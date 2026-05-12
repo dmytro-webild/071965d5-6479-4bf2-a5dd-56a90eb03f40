@@ -71,7 +71,7 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/fruit-stand-background_23-2147960255.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fruit-stand-background_23-2147960255.jpg?_wi=1",
           imageAlt: "Grocery hero scene",
         },
         {
@@ -142,7 +142,7 @@ export default function LandingPage() {
           description: "Fresh & Chilled",
           bentoComponent: "reveal-icon",
           icon: Milk,
-          imageSrc: "http://img.b2bpic.net/free-photo/fruit-stand-background_23-2147960255.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fruit-stand-background_23-2147960255.jpg?_wi=2",
           imageAlt: "High angle delicious vegetables in market",
         },
         {
@@ -150,7 +150,7 @@ export default function LandingPage() {
           description: "Biscuits & Soda",
           bentoComponent: "reveal-icon",
           icon: Cookie,
-          imageSrc: "http://img.b2bpic.net/free-photo/stashed-flour-used-cooking_23-2149517180.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stashed-flour-used-cooking_23-2149517180.jpg?_wi=1",
           imageAlt: "High angle delicious vegetables in market",
         },
       ]}
@@ -169,7 +169,7 @@ export default function LandingPage() {
           id: "1",
           name: "Premium Atta",
           price: "₹450",
-          imageSrc: "http://img.b2bpic.net/free-photo/stashed-flour-used-cooking_23-2149517180.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stashed-flour-used-cooking_23-2149517180.jpg?_wi=2",
         },
         {
           id: "2",
